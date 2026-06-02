@@ -1,0 +1,6 @@
+{
+  "name": "NGOAI",
+  "description": "NGOAI – Empowering NGOs Through Artificial Intelligence by automating campaigns, proposals, fundraising, and impact reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
